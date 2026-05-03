@@ -1,0 +1,58 @@
+const projects = [
+  {
+    tier: 'starter',
+    title: 'Clean Landing Page',
+    description: 'A conversion-ready landing page for small businesses that need a polished web presence fast.',
+    features: [
+      'Clear one-page story from hero to CTA',
+      'Trust-building sections for local clients',
+      'Mobile-friendly layout that reads cleanly',
+      'Fast load and lightweight styling',
+      'Professional look without unnecessary complexity',
+    ],
+    techStack: ['React', 'Tailwind CSS'],
+    highlighted: false,
+    badges: [],
+    imageBg: 'from-slate-200 to-slate-300',
+    accentColor: 'slate',
+  },
+  {
+    tier: 'standard',
+    title: 'Multi-Page Business Site',
+    description: 'A scalable business website with strong brand structure and consistent user flow across pages.',
+    features: [
+      'Distinct page journeys for each audience segment',
+      'Reusable UI blocks for faster content expansion',
+      'Consistent visual system across all sections',
+      'Editorial spacing and stronger typography hierarchy',
+      'Better readability for long-form business content',
+      'Confident desktop and mobile experience',
+    ],
+    techStack: ['React', 'Tailwind CSS'],
+    highlighted: true,
+    badges: [],
+    imageBg: 'from-indigo-200 to-indigo-300',
+    accentColor: 'indigo',
+  },
+  {
+    tier: 'advanced',
+    title: 'Full-Featured Web App',
+    description: 'A premium product experience with motion, accessibility, and speed tuned for modern SaaS teams.',
+    features: [
+      'Subtle motion that guides attention to key actions',
+      'Inclusive UX that works for keyboard and assistive tech users',
+      'Fast interactions with performance-first rendering',
+      'Cleaner onboarding experience through structured content hierarchy',
+      'Confident product polish for investor and customer demos',
+      'Built to feel modern without sacrificing usability',
+      'Optimized media handling for smoother page loads',
+    ],
+    techStack: ['React', 'Tailwind CSS', 'GSAP'],
+    highlighted: false,
+    badges: ['Optimized', 'Accessible', 'Animated'],
+    imageBg: 'from-amber-200 to-orange-300',
+    accentColor: 'amber',
+  },
+]
+
+export default projects

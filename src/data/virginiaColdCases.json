@@ -1,0 +1,192 @@
+{
+  "source": {
+    "name": "Virginia State Police Cold Case Data",
+    "provider": "Virginia Open Data Portal",
+    "url": "https://data.virginia.gov/dataset/virginia-state-police-cold-case-data",
+    "api": "https://data.virginia.gov/api/3/action/datastore_search?resource_id=3461f303-8203-4920-a3de-643fea2ab201",
+    "retrieved": "2026-05-02",
+    "note": "Public records normalized for this portfolio demo. Images are generic licensed scene imagery, not victim photos."
+  },
+  "cases": [
+    {
+      "id": "2022-0003209",
+      "title": "Roger L. Crowder Sr.",
+      "date": "December 22, 1967",
+      "category": "Homicide",
+      "location": "Verona, Virginia",
+      "agency": "Augusta County Sheriff's Office",
+      "excerpt": "Roger L. Crowder Sr. was murdered at a gas station in Verona, Virginia. Investigators continue to ask anyone with information to contact the Augusta County Sheriff's Office.",
+      "readTime": "Official record",
+      "featured": true,
+      "image": {
+        "src": "https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=900&q=80",
+        "alt": "A quiet rural road at dusk"
+      }
+    },
+    {
+      "id": "2018-0001702",
+      "title": "Keith T. Whitmore",
+      "date": "April 10, 2018",
+      "category": "Missing Person",
+      "location": "Greenville, Virginia",
+      "agency": "Augusta County Sheriff's Office",
+      "excerpt": "Keith T. Whitmore was reported missing by family members after last being seen in the Greenville area of Augusta County in April 2018.",
+      "readTime": "Official record",
+      "featured": true,
+      "image": {
+        "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80",
+        "alt": "A wooded landscape under cloudy light"
+      }
+    },
+    {
+      "id": "2021-0002588",
+      "title": "Khaleesi Hope Cuthriell",
+      "date": "January 10, 2021",
+      "category": "Homicide",
+      "location": "Waynesboro, Virginia",
+      "agency": "Augusta County Sheriff's Office",
+      "excerpt": "Khaleesi Hope Cuthriell was last seen in Augusta County in January 2021. Her remains have not been located, and the case remains listed in the cold case database.",
+      "readTime": "Official record",
+      "featured": false,
+      "image": {
+        "src": "https://images.unsplash.com/photo-1444723121867-7a241cacace9?auto=format&fit=crop&w=900&q=80",
+        "alt": "A foggy tree line in muted morning light"
+      }
+    },
+    {
+      "id": "2008-0002021",
+      "title": "Margaret Gail Stamper-White",
+      "date": "May 13, 2008",
+      "category": "Missing Person",
+      "location": "Crimora, Virginia",
+      "agency": "Augusta County Sheriff's Office",
+      "excerpt": "Margaret Gail Stamper-White was reported missing after last being seen at her Crimora residence in May 2008. Authorities classified the case as missing and endangered.",
+      "readTime": "Official record",
+      "featured": false,
+      "image": {
+        "src": "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=900&q=80",
+        "alt": "A narrow road through dense forest"
+      }
+    },
+    {
+      "id": "2012-0003059",
+      "title": "Robert \"Bobby\" Fitzgerald",
+      "date": "November 11, 2011",
+      "category": "Missing Person",
+      "location": "West Augusta, Virginia",
+      "agency": "Augusta County Sheriff's Office",
+      "excerpt": "Robert Fitzgerald disappeared after his car was located near the Confederate Breastworks parking area at the top of Shenandoah Mountain.",
+      "readTime": "Official record",
+      "featured": false,
+      "image": {
+        "src": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=80",
+        "alt": "A mountain road crossing a quiet overlook"
+      }
+    },
+    {
+      "id": "2475-90",
+      "title": "Tammy Eleene Salyer",
+      "date": "February 27, 1990",
+      "category": "Homicide",
+      "location": "Bristol, Virginia",
+      "agency": "Bristol Police Department",
+      "excerpt": "Tammy Eleene Salyer was found in her vehicle near Interstate 81 after leaving work late at night. Investigators determined she had been shot.",
+      "readTime": "Official record",
+      "featured": false,
+      "image": {
+        "src": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=80",
+        "alt": "A city street and highway corridor at night"
+      }
+    },
+    {
+      "id": "1980-46920",
+      "title": "Harry Stephens",
+      "date": "November 19, 1980",
+      "category": "Homicide",
+      "location": "Chesterfield, Virginia",
+      "agency": "Chesapeake Police Department",
+      "excerpt": "Harry Stephens was identified after remains were found in an empty field near Cornland Road. His death was attributed to a gunshot wound.",
+      "readTime": "Official record",
+      "featured": false,
+      "image": {
+        "src": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=80",
+        "alt": "An open field beneath a dramatic sky"
+      }
+    },
+    {
+      "id": "1983-54436",
+      "title": "John Doe - Happy Acres Road",
+      "date": "November 19, 1983",
+      "category": "Unidentified Remains",
+      "location": "Chesapeake, Virginia",
+      "agency": "Chesapeake Police Department",
+      "excerpt": "A group of hunters discovered unidentified skeletal remains near the dead end of Happy Acres Road. Personal effects were recovered but no identification was found.",
+      "readTime": "Official record",
+      "featured": false,
+      "image": {
+        "src": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=900&q=80",
+        "alt": "A dense forest with low natural light"
+      }
+    },
+    {
+      "id": "2014-64138",
+      "title": "Trevor Baldwin",
+      "date": "September 30, 2014",
+      "category": "Homicide",
+      "location": "Chesapeake, Virginia",
+      "agency": "Chesapeake Police Department",
+      "excerpt": "Trevor Baldwin was found after a vehicle crash near Dunedin Drive and Tasman Court. Police determined he had been shot before the crash.",
+      "readTime": "Official record",
+      "featured": false,
+      "image": {
+        "src": "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=80",
+        "alt": "A quiet residential neighborhood street"
+      }
+    },
+    {
+      "id": "1981-06040133",
+      "title": "Donna Ruth Dobbs",
+      "date": "June 4, 1981",
+      "category": "Homicide",
+      "location": "Chesterfield, Virginia",
+      "agency": "Chesterfield County Police",
+      "excerpt": "Donna Dobbs was found shot and killed inside her home on Old Gun Road in Chesterfield. The case remains listed among Virginia cold cases.",
+      "readTime": "Official record",
+      "featured": false,
+      "image": {
+        "src": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80",
+        "alt": "A suburban house exterior in evening light"
+      }
+    },
+    {
+      "id": "2003-07070185",
+      "title": "Charles Cole",
+      "date": "July 7, 2003",
+      "category": "Homicide",
+      "location": "Chesterfield, Virginia",
+      "agency": "Chesterfield County Police",
+      "excerpt": "Charles Cole's body was recovered from a private pond. A later examination changed the finding from accidental drowning to homicide.",
+      "readTime": "Official record",
+      "featured": false,
+      "image": {
+        "src": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=80",
+        "alt": "A still body of water under dark clouds"
+      }
+    },
+    {
+      "id": "2004-10010237",
+      "title": "Melvin Tanner",
+      "date": "October 1, 2004",
+      "category": "Homicide",
+      "location": "Chesterfield, Virginia",
+      "agency": "Chesterfield County Police",
+      "excerpt": "Melvin Tanner was shot and killed on Castlewood Road in Chesterfield County. The case remains open for public tips.",
+      "readTime": "Official record",
+      "featured": false,
+      "image": {
+        "src": "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=80",
+        "alt": "A dark urban exterior with geometric shadows"
+      }
+    }
+  ]
+}
